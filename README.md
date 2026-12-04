@@ -39,11 +39,3 @@ python -m src.pipeline --input data/processed/reddit_posts.csv --out outputs_red
 | `src/vocabulary.py`, `similarity.py`, `report.py` | terms, TF-IDF similarity + permutation check, charts |
 | `src/pipeline.py` | end-to-end run |
 | `tests/` | offline tests (sentiment/detector stubbed) |
-
-## Status
-
-Done: all modules above; 7 tests pass; demo pipeline runs end to end on the synthetic set.
-Not yet run: VADER, the RoBERTa detector, PRAW and archive collectors (no packages/network in the build sandbox).
-Open: see "Setup required" in the hand-off notes (credentials, historical source, subreddit choice, detector revision hash).
-
-Reddit credentials must only live in `.env` (git-ignored). Synthetic data is for testing only.
