@@ -1,0 +1,29 @@
+# Collection settings. The subreddit lists are PLACEHOLDERS - confirm/replace them (see README).
+# Each topic needs several mid-to-large subreddits so every year-topic cell gets enough posts.
+
+[sampling]
+posts_per_year_per_topic = 1000    # target cap per (year, topic) cell
+min_text_chars = 40
+seed = 42                          # reproducible within-month sampling
+min_body_chars = 150               # keep only self/text posts with a real body (drops headline link posts)
+include_comments = true
+comments_per_year_per_topic = 1000
+min_comment_chars = 100            # drop very short comments
+
+[topics]
+technology = ["techsupport", "buildapc", "learnprogramming"]
+education  = ["college", "AskAcademia", "GradSchool"]
+hobbies    = ["gardening", "woodworking", "photography"]
+
+[years]
+earlier = [2019, 2020, 2021]
+later   = [2023, 2024, 2025, 2026]   # 2022 intentionally excluded
+
+[archive]                            # historical source (needed for 2019-2021)
+base_url = "https://arctic-shift.photon-reddit.com/api/posts/search"
+comments_url = "https://arctic-shift.photon-reddit.com/api/comments/search"
+page_size = 100
+sleep_seconds = 1.0
+
+[reddit_api]                         # official API (recent years only; ~1,000-item listing cap)
+listing_limit = 1000

@@ -1,0 +1,12 @@
+# Python 3.12. Install PyTorch separately first (CUDA 12.8 build for the RTX 5060):
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+pandas==3.0.3
+scikit-learn==1.9.0
+matplotlib==3.11.2
+seaborn==0.13.2
+praw==8.0.3
+python-dotenv
+requests
+vaderSentiment==3.3.2
+transformers==5.9.0
+pytest==9.1.1
